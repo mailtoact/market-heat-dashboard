@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T18:00:46.921024+00:00",
+  "generated_at": "2026-11-28T19:00:50.814872+00:00",
   "heat_score": {
-    "score": 37,
+    "score": 38,
     "regime": "Elevated"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 57.1% above 50MA with an A/D ratio of 4.6x.",
+    "narrative": "Market participation stands at 53.6% above 50MA with an A/D ratio of 4.6x.",
     "portfolio_guidance": {
       "stance": "NEUTRAL / TACTICAL",
       "equities": "Core Allocation (High-Quality Growth)",
@@ -43,7 +43,7 @@
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "57.1",
+      "value": "53.6",
       "unit": "%",
       "trend": "rising",
       "status": "live",
