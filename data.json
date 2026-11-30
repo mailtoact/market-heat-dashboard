@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T14:00:46.670514+00:00",
+  "generated_at": "2026-11-30T15:00:52.139924+00:00",
   "heat_score": {
-    "score": 38,
+    "score": 51,
     "regime": "Elevated"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 55.2% above 50MA with an A/D ratio of 4.8x.",
+    "narrative": "Market participation stands at 62.1% above 50MA with an A/D ratio of 0.71x.",
     "portfolio_guidance": {
       "stance": "NEUTRAL / TACTICAL",
       "equities": "Core Allocation (High-Quality Growth)",
@@ -24,26 +24,26 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "23.8",
+      "value": "23.09",
       "unit": "",
       "trend": "falling",
-      "change_pct": -0.04,
+      "change_pct": -3.02,
       "status": "live",
       "date": "2026-11-30",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "4.8",
+      "value": "0.71",
       "unit": "x",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-11-30",
-      "source": "S&P Sample (24:5)"
+      "source": "S&P Sample (12:17)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "55.2",
+      "value": "62.1",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "84.35",
+      "value": "83.92",
       "unit": "$",
       "trend": "rising",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "104.38",
+      "value": "104.41",
       "unit": "",
       "trend": "rising",
       "status": "live",
