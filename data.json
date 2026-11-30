@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:00:44.190780+00:00",
+  "generated_at": "2026-11-30T06:00:45.349174+00:00",
   "heat_score": {
     "score": 37,
     "regime": "Elevated"
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "75.0",
+      "value": "78.6",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,16 +61,16 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "83.08",
+      "value": "84.21",
       "unit": "$",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-11-30",
       "source": "NYMEX"
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "104.01",
+      "value": "104.14",
       "unit": "",
       "trend": "rising",
       "status": "live",
