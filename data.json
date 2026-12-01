@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:00:52.012864+00:00",
+  "generated_at": "2026-12-01T00:00:46.457351+00:00",
   "heat_score": {
     "score": 50,
     "regime": "Elevated"
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 58.6% above 50MA with an A/D ratio of 0.71x.",
+    "narrative": "Market participation stands at 57.1% above 50MA with an A/D ratio of 0.75x.",
     "portfolio_guidance": {
       "stance": "NEUTRAL / TACTICAL",
       "equities": "Core Allocation (High-Quality Growth)",
@@ -29,52 +29,52 @@
       "trend": "falling",
       "change_pct": -7.77,
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.71",
+      "value": "0.75",
       "unit": "x",
       "trend": "falling",
       "status": "live",
-      "date": "2026-11-30",
-      "source": "S&P Sample (12:17)"
+      "date": "2026-12-01",
+      "source": "S&P Sample (12:16)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "58.6",
+      "value": "57.1",
       "unit": "%",
       "trend": "rising",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "S&P 500"
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "72.4",
+      "value": "71.4",
       "unit": "%",
       "trend": "rising",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "S&P 500"
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "82.51",
+      "value": "82.36",
       "unit": "$",
       "trend": "falling",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "NYMEX"
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "104.43",
+      "value": "104.42",
       "unit": "",
       "trend": "rising",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "ICE"
     },
     "y2": {
@@ -83,7 +83,7 @@
       "unit": "%",
       "trend": "rising",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "FRED"
     },
     "y10": {
@@ -92,7 +92,7 @@
       "unit": "%",
       "trend": "rising",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "FRED"
     },
     "spread_10y2y": {
@@ -101,7 +101,7 @@
       "unit": "%",
       "trend": "falling",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "FRED"
     },
     "hy_spread": {
@@ -110,7 +110,7 @@
       "unit": "%",
       "trend": "falling",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "FRED"
     },
     "unemployment": {
@@ -119,7 +119,7 @@
       "unit": "%",
       "trend": "falling",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "BLS"
     },
     "sahm_rule": {
@@ -128,7 +128,7 @@
       "unit": "pp",
       "trend": "flat",
       "status": "live",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "FRED"
     }
   }
