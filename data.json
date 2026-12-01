@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T19:00:47.638475+00:00",
+  "generated_at": "2026-12-01T20:00:57.882003+00:00",
   "heat_score": {
-    "score": 42,
+    "score": 46,
     "regime": "Elevated"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 57.1% above 50MA with an A/D ratio of 1.0x.",
+    "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 0.93x.",
     "portfolio_guidance": {
       "stance": "NEUTRAL / TACTICAL",
       "equities": "Core Allocation (High-Quality Growth)",
@@ -24,35 +24,35 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "19.46",
+      "value": "19.31",
       "unit": "",
       "trend": "falling",
-      "change_pct": -11.38,
+      "change_pct": -12.07,
       "status": "live",
       "date": "2026-12-01",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "1.0",
+      "value": "0.93",
       "unit": "x",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-01",
-      "source": "S&P Sample (14:14)"
+      "source": "S&P Sample (14:15)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "57.1",
+      "value": "48.3",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-01",
       "source": "S&P 500"
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "75.0",
+      "value": "75.9",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "86.23",
+      "value": "86.33",
       "unit": "$",
       "trend": "rising",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "104.68",
+      "value": "104.73",
       "unit": "",
       "trend": "rising",
       "status": "live",
