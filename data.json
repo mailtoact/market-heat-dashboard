@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:00:48.243640+00:00",
+  "generated_at": "2026-12-02T04:00:45.621754+00:00",
   "heat_score": {
     "score": 50,
     "regime": "Elevated"
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "86.52",
+      "value": "86.63",
       "unit": "$",
       "trend": "rising",
       "status": "live",
