@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:00:48.918137+00:00",
+  "generated_at": "2026-12-04T07:00:50.056442+00:00",
   "heat_score": {
     "score": 44,
     "regime": "Elevated"
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "83.78",
+      "value": "83.99",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "105.11",
+      "value": "105.13",
       "unit": "",
       "trend": "rising",
       "status": "live",
