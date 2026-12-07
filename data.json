@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T11:00:50.617081+00:00",
+  "generated_at": "2026-12-07T12:00:52.505807+00:00",
   "heat_score": {
-    "score": 40,
+    "score": 39,
     "regime": "Elevated"
   },
   "data_health": {
@@ -24,10 +24,10 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "22.15",
+      "value": "21.57",
       "unit": "",
-      "trend": "rising",
-      "change_pct": 2.22,
+      "trend": "falling",
+      "change_pct": -0.46,
       "status": "live",
       "date": "2026-12-07",
       "source": "CBOE"
@@ -61,16 +61,16 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "83.73",
+      "value": "83.15",
       "unit": "$",
-      "trend": "rising",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-07",
       "source": "NYMEX"
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "104.66",
+      "value": "104.6",
       "unit": "",
       "trend": "falling",
       "status": "live",
