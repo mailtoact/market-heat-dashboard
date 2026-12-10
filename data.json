@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T21:01:45.265978+00:00",
+  "generated_at": "2026-12-10T22:01:47.450543+00:00",
   "heat_score": {
-    "score": 70,
+    "score": 72,
     "regime": "High Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 42.9% above 50MA with an A/D ratio of 0.08x.",
+    "narrative": "Market participation stands at 41.4% above 50MA with an A/D ratio of 0.07x.",
     "portfolio_guidance": {
       "stance": "CAUTIOUS / HEDGE RISKS",
       "equities": "Neutral / Selective Quality",
@@ -24,26 +24,26 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "25.51",
+      "value": "26.23",
       "unit": "",
       "trend": "rising",
-      "change_pct": 23.06,
+      "change_pct": 26.53,
       "status": "live",
       "date": "2026-12-10",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.08",
+      "value": "0.07",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-10",
-      "source": "S&P Sample (2:26)"
+      "source": "S&P Sample (2:27)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "42.9",
+      "value": "41.4",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "67.9",
+      "value": "69.0",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "81.53",
+      "value": "81.4",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "105.71",
+      "value": "105.69",
       "unit": "",
       "trend": "rising",
       "status": "live",
@@ -79,18 +79,18 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.83",
+      "value": "4.78",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-10",
       "source": "FRED"
     },
     "y10": {
       "label": "10-Year Treasury",
-      "value": "5.01",
+      "value": "4.92",
       "unit": "%",
-      "trend": "flat",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-10",
       "source": "FRED"
