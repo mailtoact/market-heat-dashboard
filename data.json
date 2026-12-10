@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:00:52.766050+00:00",
+  "generated_at": "2026-12-10T18:01:04.309482+00:00",
   "heat_score": {
     "score": 69,
     "regime": "High Heat"
@@ -24,10 +24,10 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "24.31",
+      "value": "24.55",
       "unit": "",
       "trend": "rising",
-      "change_pct": 17.27,
+      "change_pct": 18.43,
       "status": "live",
       "date": "2026-12-10",
       "source": "CBOE"
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "72.4",
+      "value": "69.0",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "81.56",
+      "value": "81.92",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "105.37",
+      "value": "105.5",
       "unit": "",
       "trend": "rising",
       "status": "live",
@@ -106,9 +106,9 @@
     },
     "hy_spread": {
       "label": "High Yield Spread",
-      "value": "3.6",
+      "value": "3.65",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-10",
       "source": "FRED"
