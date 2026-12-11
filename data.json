@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T14:01:45.491093+00:00",
+  "generated_at": "2026-12-11T15:01:47.320358+00:00",
   "heat_score": {
-    "score": 73,
+    "score": 62,
     "regime": "High Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 39.3% above 50MA with an A/D ratio of 0.08x.",
+    "narrative": "Market participation stands at 41.4% above 50MA with an A/D ratio of 0.81x.",
     "portfolio_guidance": {
       "stance": "CAUTIOUS / HEDGE RISKS",
       "equities": "Neutral / Selective Quality",
@@ -24,26 +24,26 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "26.15",
+      "value": "26.12",
       "unit": "",
       "trend": "falling",
-      "change_pct": -0.3,
+      "change_pct": -0.42,
       "status": "live",
       "date": "2026-12-11",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.08",
+      "value": "0.81",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-11",
-      "source": "S&P Sample (2:26)"
+      "source": "S&P Sample (13:16)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "39.3",
+      "value": "41.4",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "67.9",
+      "value": "65.5",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "77.74",
+      "value": "76.36",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "105.26",
+      "value": "105.39",
       "unit": "",
       "trend": "falling",
       "status": "live",
@@ -106,7 +106,7 @@
     },
     "hy_spread": {
       "label": "High Yield Spread",
-      "value": "3.65",
+      "value": "3.76",
       "unit": "%",
       "trend": "rising",
       "status": "live",
