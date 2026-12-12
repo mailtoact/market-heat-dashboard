@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:01:43.378104+00:00",
+  "generated_at": "2026-12-12T02:01:46.063055+00:00",
   "heat_score": {
     "score": 66,
     "regime": "High Heat"
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "67.9",
+      "value": "71.4",
       "unit": "%",
       "trend": "rising",
       "status": "live",
