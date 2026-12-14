@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T16:01:46.553904+00:00",
+  "generated_at": "2026-12-14T17:01:45.061626+00:00",
   "heat_score": {
-    "score": 54,
-    "regime": "Elevated"
+    "score": 57,
+    "regime": "High Heat"
   },
   "data_health": {
     "status": "healthy",
@@ -10,40 +10,40 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 41.4% above 50MA with an A/D ratio of 0.93x.",
+    "narrative": "Market participation stands at 42.9% above 50MA with an A/D ratio of 0.75x.",
     "portfolio_guidance": {
-      "stance": "NEUTRAL / TACTICAL",
-      "equities": "Core Allocation (High-Quality Growth)",
-      "gold": "Hold Core Position",
-      "btc": "Tactical Allocation",
-      "bonds": "Neutral Duration",
-      "tips": "Underweight",
-      "cash": "Maintain Standard Buffer (5-10%)"
+      "stance": "CAUTIOUS / HEDGE RISKS",
+      "equities": "Neutral / Selective Quality",
+      "gold": "Accumulate on Dips",
+      "btc": "Tactical / Reduced Sizing",
+      "bonds": "Overweight Intermediate Duration",
+      "tips": "Neutral",
+      "cash": "Raise Cash (10-15% Buffer)"
     }
   },
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "22.3",
+      "value": "23.1",
       "unit": "",
       "trend": "falling",
-      "change_pct": -4.09,
+      "change_pct": -0.65,
       "status": "live",
       "date": "2026-12-14",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.93",
+      "value": "0.75",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-14",
-      "source": "S&P Sample (14:15)"
+      "source": "S&P Sample (12:16)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "41.4",
+      "value": "42.9",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "65.5",
+      "value": "67.9",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "78.3",
+      "value": "77.68",
       "unit": "$",
       "trend": "rising",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "105.92",
+      "value": "105.87",
       "unit": "",
       "trend": "rising",
       "status": "live",
