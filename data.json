@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T20:01:42.792767+00:00",
+  "generated_at": "2026-12-15T21:01:45.862695+00:00",
   "heat_score": {
-    "score": 74,
-    "regime": "High Heat"
+    "score": 76,
+    "regime": "Stress"
   },
   "data_health": {
     "status": "healthy",
@@ -10,40 +10,40 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 27.6% above 50MA with an A/D ratio of 0.32x.",
+    "narrative": "Market participation stands at 24.1% above 50MA with an A/D ratio of 0.07x.",
     "portfolio_guidance": {
-      "stance": "CAUTIOUS / HEDGE RISKS",
-      "equities": "Neutral / Selective Quality",
-      "gold": "Accumulate on Dips",
-      "btc": "Tactical / Reduced Sizing",
-      "bonds": "Overweight Intermediate Duration",
+      "stance": "DEFENSIVE / CAPITAL PRESERVATION",
+      "equities": "Underweight (Focus on Low Beta / Defensive)",
+      "gold": "Overweight (Hedge Volatility)",
+      "btc": "Underweight / Cash Neutral",
+      "bonds": "Overweight Long Duration",
       "tips": "Neutral",
-      "cash": "Raise Cash (10-15% Buffer)"
+      "cash": "Elevated (15-20% Buffer)"
     }
   },
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "24.45",
+      "value": "24.51",
       "unit": "",
       "trend": "falling",
-      "change_pct": -0.65,
+      "change_pct": -0.41,
       "status": "live",
       "date": "2026-12-15",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.32",
+      "value": "0.07",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-15",
-      "source": "S&P Sample (7:22)"
+      "source": "S&P Sample (2:27)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "27.6",
+      "value": "24.1",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "76.03",
+      "value": "75.81",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "105.73",
+      "value": "105.75",
       "unit": "",
       "trend": "falling",
       "status": "live",
