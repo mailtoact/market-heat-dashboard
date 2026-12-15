@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T16:01:45.210966+00:00",
+  "generated_at": "2026-12-15T17:01:53.376084+00:00",
   "heat_score": {
-    "score": 74,
-    "regime": "High Heat"
+    "score": 75,
+    "regime": "Stress"
   },
   "data_health": {
     "status": "healthy",
@@ -10,24 +10,24 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 32.1% above 50MA with an A/D ratio of 0.17x.",
+    "narrative": "Market participation stands at 27.6% above 50MA with an A/D ratio of 0.17x.",
     "portfolio_guidance": {
-      "stance": "CAUTIOUS / HEDGE RISKS",
-      "equities": "Neutral / Selective Quality",
-      "gold": "Accumulate on Dips",
-      "btc": "Tactical / Reduced Sizing",
-      "bonds": "Overweight Intermediate Duration",
+      "stance": "DEFENSIVE / CAPITAL PRESERVATION",
+      "equities": "Underweight (Focus on Low Beta / Defensive)",
+      "gold": "Overweight (Hedge Volatility)",
+      "btc": "Underweight / Cash Neutral",
+      "bonds": "Overweight Long Duration",
       "tips": "Neutral",
-      "cash": "Raise Cash (10-15% Buffer)"
+      "cash": "Elevated (15-20% Buffer)"
     }
   },
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "25.11",
+      "value": "24.94",
       "unit": "",
       "trend": "rising",
-      "change_pct": 2.03,
+      "change_pct": 1.34,
       "status": "live",
       "date": "2026-12-15",
       "source": "CBOE"
@@ -43,7 +43,7 @@
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "32.1",
+      "value": "27.6",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "60.7",
+      "value": "62.1",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "76.14",
+      "value": "75.84",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,9 +70,9 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "105.93",
+      "value": "105.85",
       "unit": "",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-15",
       "source": "ICE"
@@ -106,7 +106,7 @@
     },
     "hy_spread": {
       "label": "High Yield Spread",
-      "value": "3.8",
+      "value": "3.85",
       "unit": "%",
       "trend": "rising",
       "status": "live",
