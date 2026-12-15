@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T15:01:47.120991+00:00",
+  "generated_at": "2026-12-15T16:01:45.210966+00:00",
   "heat_score": {
-    "score": 66,
+    "score": 74,
     "regime": "High Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 34.5% above 50MA with an A/D ratio of 0.53x.",
+    "narrative": "Market participation stands at 32.1% above 50MA with an A/D ratio of 0.17x.",
     "portfolio_guidance": {
       "stance": "CAUTIOUS / HEDGE RISKS",
       "equities": "Neutral / Selective Quality",
@@ -24,26 +24,26 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "23.74",
+      "value": "25.11",
       "unit": "",
-      "trend": "falling",
-      "change_pct": -3.54,
+      "trend": "rising",
+      "change_pct": 2.03,
       "status": "live",
       "date": "2026-12-15",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.53",
+      "value": "0.17",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-15",
-      "source": "S&P Sample (10:19)"
+      "source": "S&P Sample (4:24)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "34.5",
+      "value": "32.1",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "65.5",
+      "value": "60.7",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "76.91",
+      "value": "76.14",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,9 +70,9 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "105.85",
+      "value": "105.93",
       "unit": "",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-15",
       "source": "ICE"
