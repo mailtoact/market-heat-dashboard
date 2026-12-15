@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T14:01:46.465861+00:00",
+  "generated_at": "2026-12-15T15:01:47.120991+00:00",
   "heat_score": {
-    "score": 67,
+    "score": 66,
     "regime": "High Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 39.3% above 50MA with an A/D ratio of 0.4x.",
+    "narrative": "Market participation stands at 34.5% above 50MA with an A/D ratio of 0.53x.",
     "portfolio_guidance": {
       "stance": "CAUTIOUS / HEDGE RISKS",
       "equities": "Neutral / Selective Quality",
@@ -24,26 +24,26 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "23.59",
+      "value": "23.74",
       "unit": "",
       "trend": "falling",
-      "change_pct": -4.14,
+      "change_pct": -3.54,
       "status": "live",
       "date": "2026-12-15",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.4",
+      "value": "0.53",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-15",
-      "source": "S&P Sample (8:20)"
+      "source": "S&P Sample (10:19)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "39.3",
+      "value": "34.5",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "67.9",
+      "value": "65.5",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "76.96",
+      "value": "76.91",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,9 +70,9 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.02",
+      "value": "105.85",
       "unit": "",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-15",
       "source": "ICE"
