@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T05:01:52.566848+00:00",
+  "generated_at": "2026-12-16T06:01:43.560548+00:00",
   "heat_score": {
-    "score": 72,
+    "score": 69,
     "regime": "High Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 37.9% above 50MA with an A/D ratio of 0.38x.",
+    "narrative": "Market participation stands at 39.3% above 50MA with an A/D ratio of 0.4x.",
     "portfolio_guidance": {
       "stance": "CAUTIOUS / HEDGE RISKS",
       "equities": "Neutral / Selective Quality",
@@ -24,26 +24,26 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "25.4",
+      "value": "24.61",
       "unit": "",
       "trend": "rising",
-      "change_pct": 3.21,
+      "change_pct": 5.85,
       "status": "live",
       "date": "2026-12-16",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.38",
+      "value": "0.4",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-16",
-      "source": "S&P Sample (8:21)"
+      "source": "S&P Sample (8:20)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "37.9",
+      "value": "39.3",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "65.5",
+      "value": "67.9",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,16 +61,16 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "76.08",
+      "value": "76.34",
       "unit": "$",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-16",
       "source": "NYMEX"
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "105.92",
+      "value": "106.02",
       "unit": "",
       "trend": "rising",
       "status": "live",
