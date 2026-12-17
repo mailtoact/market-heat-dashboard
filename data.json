@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T08:01:46.856180+00:00",
+  "generated_at": "2026-12-17T09:01:51.453476+00:00",
   "heat_score": {
-    "score": 55,
-    "regime": "High Heat"
+    "score": 53,
+    "regime": "Elevated"
   },
   "data_health": {
     "status": "healthy",
@@ -12,22 +12,22 @@
   "interpretation": {
     "narrative": "Market participation stands at 24.1% above 50MA with an A/D ratio of 1.64x.",
     "portfolio_guidance": {
-      "stance": "CAUTIOUS / HEDGE RISKS",
-      "equities": "Neutral / Selective Quality",
-      "gold": "Accumulate on Dips",
-      "btc": "Tactical / Reduced Sizing",
-      "bonds": "Overweight Intermediate Duration",
-      "tips": "Neutral",
-      "cash": "Raise Cash (10-15% Buffer)"
+      "stance": "NEUTRAL / TACTICAL",
+      "equities": "Core Allocation (High-Quality Growth)",
+      "gold": "Hold Core Position",
+      "btc": "Tactical Allocation",
+      "bonds": "Neutral Duration",
+      "tips": "Underweight",
+      "cash": "Maintain Standard Buffer (5-10%)"
     }
   },
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "23.77",
+      "value": "22.39",
       "unit": "",
       "trend": "falling",
-      "change_pct": -6.42,
+      "change_pct": -5.81,
       "status": "live",
       "date": "2026-12-17",
       "source": "CBOE"
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "79.8",
+      "value": "79.22",
       "unit": "$",
       "trend": "rising",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.45",
+      "value": "106.34",
       "unit": "",
       "trend": "falling",
       "status": "live",
