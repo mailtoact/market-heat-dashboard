@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:01:46.318313+00:00",
+  "generated_at": "2026-12-18T00:01:44.942892+00:00",
   "heat_score": {
     "score": 38,
     "regime": "Elevated"
@@ -29,7 +29,7 @@
       "trend": "falling",
       "change_pct": -14.26,
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "CBOE"
     },
     "ad_ratio": {
@@ -38,7 +38,7 @@
       "unit": "x",
       "trend": "rising",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "S&P Sample (25:4)"
     },
     "breadth_50sma": {
@@ -47,7 +47,7 @@
       "unit": "%",
       "trend": "falling",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "S&P 500"
     },
     "breadth_200sma": {
@@ -56,25 +56,25 @@
       "unit": "%",
       "trend": "rising",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "S&P 500"
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "80.64",
+      "value": "80.39",
       "unit": "$",
       "trend": "rising",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "NYMEX"
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.06",
+      "value": "106.03",
       "unit": "",
       "trend": "falling",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "ICE"
     },
     "y2": {
@@ -83,7 +83,7 @@
       "unit": "%",
       "trend": "rising",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "FRED"
     },
     "y10": {
@@ -92,7 +92,7 @@
       "unit": "%",
       "trend": "rising",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "FRED"
     },
     "spread_10y2y": {
@@ -101,7 +101,7 @@
       "unit": "%",
       "trend": "falling",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "FRED"
     },
     "hy_spread": {
@@ -110,7 +110,7 @@
       "unit": "%",
       "trend": "falling",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "FRED"
     },
     "unemployment": {
@@ -119,7 +119,7 @@
       "unit": "%",
       "trend": "falling",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "BLS"
     },
     "sahm_rule": {
@@ -128,7 +128,7 @@
       "unit": "pp",
       "trend": "falling",
       "status": "live",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "FRED"
     }
   }
