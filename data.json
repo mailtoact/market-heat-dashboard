@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T14:59:05.958744+00:00",
+  "generated_at": "2026-12-18T15:01:48.275587+00:00",
   "heat_score": {
-    "score": 35,
-    "regime": "Elevated"
+    "score": 34,
+    "regime": "Low Heat"
   },
   "data_health": {
     "status": "healthy",
@@ -10,24 +10,24 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 42.9% above 50MA with an A/D ratio of 3.0x.",
+    "narrative": "Market participation stands at 46.4% above 50MA with an A/D ratio of 3.0x.",
     "portfolio_guidance": {
-      "stance": "NEUTRAL / TACTICAL",
-      "equities": "Core Allocation (High-Quality Growth)",
-      "gold": "Hold Core Position",
-      "btc": "Tactical Allocation",
-      "bonds": "Neutral Duration",
+      "stance": "BULLISH / ACCUMULATE",
+      "equities": "Overweight Broad Equities & Growth",
+      "gold": "Hold Core Strategic Allocation",
+      "btc": "Overweight / Risk-On Tilt",
+      "bonds": "Neutral / Short Duration Yield",
       "tips": "Underweight",
-      "cash": "Maintain Standard Buffer (5-10%)"
+      "cash": "Deploy Excess Cash (5% Minimum)"
     }
   },
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "19.94",
+      "value": "19.78",
       "unit": "",
       "trend": "falling",
-      "change_pct": -2.16,
+      "change_pct": -2.94,
       "status": "live",
       "date": "2026-12-18",
       "source": "CBOE"
@@ -43,7 +43,7 @@
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "42.9",
+      "value": "46.4",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "75.0",
+      "value": "71.4",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "80.9",
+      "value": "80.76",
       "unit": "$",
       "trend": "falling",
       "status": "live",
