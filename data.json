@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:01:49.875545+00:00",
+  "generated_at": "2026-12-18T22:02:06.662014+00:00",
   "heat_score": {
     "score": 30,
     "regime": "Low Heat"
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 44.8% above 50MA with an A/D ratio of 8.67x.",
+    "narrative": "Market participation stands at 44.8% above 50MA with an A/D ratio of 13.5x.",
     "portfolio_guidance": {
       "stance": "BULLISH / ACCUMULATE",
       "equities": "Overweight Broad Equities & Growth",
@@ -24,22 +24,22 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "17.51",
+      "value": "17.39",
       "unit": "",
       "trend": "falling",
-      "change_pct": -14.08,
+      "change_pct": -14.67,
       "status": "live",
       "date": "2026-12-18",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "8.67",
+      "value": "13.5",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-18",
-      "source": "S&P Sample (26:3)"
+      "source": "S&P Sample (27:2)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "80.94",
+      "value": "81.01",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.39",
+      "value": "106.45",
       "unit": "",
       "trend": "rising",
       "status": "live",
@@ -79,7 +79,7 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.71",
+      "value": "4.81",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -88,7 +88,7 @@
     },
     "y10": {
       "label": "10-Year Treasury",
-      "value": "4.9",
+      "value": "4.99",
       "unit": "%",
       "trend": "rising",
       "status": "live",
