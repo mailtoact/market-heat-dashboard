@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:43:51.030637+00:00",
+  "generated_at": "2026-12-19T11:01:41.342047+00:00",
   "heat_score": {
     "score": 30,
     "regime": "Low Heat"
@@ -97,9 +97,9 @@
     },
     "spread_10y2y": {
       "label": "10Y-2Y Spread",
-      "value": "0.17",
+      "value": "0.07",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-19",
       "source": "FRED"
@@ -124,9 +124,9 @@
     },
     "sahm_rule": {
       "label": "Sahm Rule Indicator",
-      "value": "-0.03",
+      "value": "0.33",
       "unit": "pp",
-      "trend": "falling",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-19",
       "source": "FRED"
