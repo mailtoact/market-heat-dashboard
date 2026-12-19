@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:01:40.813846+00:00",
+  "generated_at": "2026-12-19T06:01:49.603877+00:00",
   "heat_score": {
     "score": 30,
     "regime": "Low Heat"
@@ -79,18 +79,18 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.15",
+      "value": "4.81",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-19",
       "source": "FRED"
     },
     "y10": {
       "label": "10-Year Treasury",
-      "value": "4.99",
+      "value": "4.22",
       "unit": "%",
-      "trend": "rising",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-19",
       "source": "FRED"
