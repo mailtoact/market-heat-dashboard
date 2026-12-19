@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T04:01:43.348359+00:00",
+  "generated_at": "2026-12-19T05:01:40.813846+00:00",
   "heat_score": {
-    "score": 31,
+    "score": 30,
     "regime": "Low Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 42.9% above 50MA with an A/D ratio of 13.0x.",
+    "narrative": "Market participation stands at 44.8% above 50MA with an A/D ratio of 13.5x.",
     "portfolio_guidance": {
       "stance": "BULLISH / ACCUMULATE",
       "equities": "Overweight Broad Equities & Growth",
@@ -34,16 +34,16 @@
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "13.0",
+      "value": "13.5",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-19",
-      "source": "S&P Sample (26:2)"
+      "source": "S&P Sample (27:2)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "42.9",
+      "value": "44.8",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "75.0",
+      "value": "75.9",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "81.05",
+      "value": "81.25",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.44",
+      "value": "106.29",
       "unit": "",
       "trend": "rising",
       "status": "live",
@@ -79,9 +79,9 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.81",
+      "value": "4.15",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-19",
       "source": "FRED"
@@ -97,9 +97,9 @@
     },
     "spread_10y2y": {
       "label": "10Y-2Y Spread",
-      "value": "0.17",
+      "value": "0.07",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-19",
       "source": "FRED"
@@ -115,9 +115,9 @@
     },
     "unemployment": {
       "label": "Unemployment",
-      "value": "4.0",
+      "value": "4.1",
       "unit": "%",
-      "trend": "falling",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-19",
       "source": "BLS"
