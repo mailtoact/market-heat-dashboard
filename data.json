@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:48:43.109911+00:00",
+  "generated_at": "2026-12-19T20:01:44.422026+00:00",
   "heat_score": {
     "score": 30,
     "regime": "Low Heat"
@@ -79,9 +79,9 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.81",
+      "value": "4.15",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-19",
       "source": "FRED"
@@ -115,9 +115,9 @@
     },
     "unemployment": {
       "label": "Unemployment",
-      "value": "4.0",
+      "value": "4.1",
       "unit": "%",
-      "trend": "falling",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-19",
       "source": "BLS"
