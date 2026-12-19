@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:53:26.393759+00:00",
+  "generated_at": "2026-12-19T16:01:45.392463+00:00",
   "heat_score": {
     "score": 30,
     "regime": "Low Heat"
@@ -88,9 +88,9 @@
     },
     "y10": {
       "label": "10-Year Treasury",
-      "value": "4.99",
+      "value": "4.22",
       "unit": "%",
-      "trend": "rising",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-19",
       "source": "FRED"
@@ -106,7 +106,7 @@
     },
     "hy_spread": {
       "label": "High Yield Spread",
-      "value": "3.71",
+      "value": "3.25",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -115,9 +115,9 @@
     },
     "unemployment": {
       "label": "Unemployment",
-      "value": "4.0",
+      "value": "4.1",
       "unit": "%",
-      "trend": "falling",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-19",
       "source": "BLS"
