@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:01:45.392463+00:00",
+  "generated_at": "2026-12-19T17:01:53.899014+00:00",
   "heat_score": {
     "score": 30,
     "regime": "Low Heat"
@@ -79,9 +79,9 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.15",
+      "value": "4.81",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-19",
       "source": "FRED"
