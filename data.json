@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T01:53:18.889269+00:00",
+  "generated_at": "2026-12-20T02:01:50.898128+00:00",
   "heat_score": {
-    "score": 31,
+    "score": 29,
     "regime": "Low Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 42.9% above 50MA with an A/D ratio of 13.0x.",
+    "narrative": "Market participation stands at 46.4% above 50MA with an A/D ratio of 27.0x.",
     "portfolio_guidance": {
       "stance": "BULLISH / ACCUMULATE",
       "equities": "Overweight Broad Equities & Growth",
@@ -34,16 +34,16 @@
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "13.0",
+      "value": "27.0",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-20",
-      "source": "S&P Sample (26:2)"
+      "source": "S&P Sample (27:1)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "42.9",
+      "value": "46.4",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "75.0",
+      "value": "78.6",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -97,16 +97,16 @@
     },
     "spread_10y2y": {
       "label": "10Y-2Y Spread",
-      "value": "0.07",
+      "value": "0.17",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-20",
       "source": "FRED"
     },
     "hy_spread": {
       "label": "High Yield Spread",
-      "value": "3.25",
+      "value": "3.71",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -124,9 +124,9 @@
     },
     "sahm_rule": {
       "label": "Sahm Rule Indicator",
-      "value": "0.33",
+      "value": "-0.03",
       "unit": "pp",
-      "trend": "flat",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-20",
       "source": "FRED"
