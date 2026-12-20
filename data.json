@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:00:54.514672+00:00",
+  "generated_at": "2026-12-20T09:01:42.000507+00:00",
   "heat_score": {
     "score": 30,
     "regime": "Low Heat"
@@ -79,27 +79,27 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.81",
+      "value": "4.15",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-20",
       "source": "FRED"
     },
     "y10": {
       "label": "10-Year Treasury",
-      "value": "4.99",
+      "value": "4.22",
       "unit": "%",
-      "trend": "rising",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-20",
       "source": "FRED"
     },
     "spread_10y2y": {
       "label": "10Y-2Y Spread",
-      "value": "0.17",
+      "value": "0.07",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-20",
       "source": "FRED"
@@ -115,9 +115,9 @@
     },
     "unemployment": {
       "label": "Unemployment",
-      "value": "4.0",
+      "value": "4.1",
       "unit": "%",
-      "trend": "falling",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-20",
       "source": "BLS"
