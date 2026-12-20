@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:02:00.751996+00:00",
+  "generated_at": "2026-12-20T04:01:49.764629+00:00",
   "heat_score": {
     "score": 30,
     "regime": "Low Heat"
@@ -115,9 +115,9 @@
     },
     "unemployment": {
       "label": "Unemployment",
-      "value": "4.0",
+      "value": "4.1",
       "unit": "%",
-      "trend": "falling",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-20",
       "source": "BLS"
