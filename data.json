@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T01:01:44.640910+00:00",
+  "generated_at": "2026-12-21T02:00:45.068223+00:00",
   "heat_score": {
-    "score": 29,
+    "score": 30,
     "regime": "Low Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 46.4% above 50MA with an A/D ratio of 13.0x.",
+    "narrative": "Market participation stands at 44.8% above 50MA with an A/D ratio of 13.5x.",
     "portfolio_guidance": {
       "stance": "BULLISH / ACCUMULATE",
       "equities": "Overweight Broad Equities & Growth",
@@ -34,16 +34,16 @@
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "13.0",
+      "value": "13.5",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-21",
-      "source": "S&P Sample (26:2)"
+      "source": "S&P Sample (27:2)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "46.4",
+      "value": "44.8",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "78.6",
+      "value": "75.9",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,16 +61,16 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "80.92",
+      "value": "81.3",
       "unit": "$",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-21",
       "source": "NYMEX"
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.28",
+      "value": "106.24",
       "unit": "",
       "trend": "falling",
       "status": "live",
@@ -106,7 +106,7 @@
     },
     "hy_spread": {
       "label": "High Yield Spread",
-      "value": "3.25",
+      "value": "3.71",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -124,9 +124,9 @@
     },
     "sahm_rule": {
       "label": "Sahm Rule Indicator",
-      "value": "-0.03",
+      "value": "0.33",
       "unit": "pp",
-      "trend": "falling",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-21",
       "source": "FRED"
