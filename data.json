@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T18:54:22.928514+00:00",
+  "generated_at": "2026-12-21T19:01:45.792998+00:00",
   "heat_score": {
-    "score": 38,
+    "score": 37,
     "regime": "Elevated"
   },
   "data_health": {
@@ -24,10 +24,10 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "17.18",
+      "value": "17.06",
       "unit": "",
       "trend": "falling",
-      "change_pct": -1.21,
+      "change_pct": -1.9,
       "status": "live",
       "date": "2026-12-21",
       "source": "CBOE"
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "81.49",
+      "value": "81.42",
       "unit": "$",
       "trend": "rising",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.17",
+      "value": "106.16",
       "unit": "",
       "trend": "falling",
       "status": "live",
@@ -79,34 +79,34 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.15",
+      "value": "4.81",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-21",
       "source": "FRED"
     },
     "y10": {
       "label": "10-Year Treasury",
-      "value": "4.99",
+      "value": "4.22",
       "unit": "%",
-      "trend": "rising",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-21",
       "source": "FRED"
     },
     "spread_10y2y": {
       "label": "10Y-2Y Spread",
-      "value": "0.07",
+      "value": "0.17",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-21",
       "source": "FRED"
     },
     "hy_spread": {
       "label": "High Yield Spread",
-      "value": "3.25",
+      "value": "3.65",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -115,9 +115,9 @@
     },
     "unemployment": {
       "label": "Unemployment",
-      "value": "4.0",
+      "value": "4.1",
       "unit": "%",
-      "trend": "falling",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-21",
       "source": "BLS"
