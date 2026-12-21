@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T17:01:48.737439+00:00",
+  "generated_at": "2026-12-21T18:01:49.904587+00:00",
   "heat_score": {
-    "score": 40,
+    "score": 36,
     "regime": "Elevated"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 41.4% above 50MA with an A/D ratio of 1.42x.",
+    "narrative": "Market participation stands at 41.4% above 50MA with an A/D ratio of 1.9x.",
     "portfolio_guidance": {
       "stance": "NEUTRAL / TACTICAL",
       "equities": "Core Allocation (High-Quality Growth)",
@@ -24,22 +24,22 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "17.68",
+      "value": "17.41",
       "unit": "",
       "trend": "rising",
-      "change_pct": 1.67,
+      "change_pct": 0.12,
       "status": "live",
       "date": "2026-12-21",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "1.42",
+      "value": "1.9",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-21",
-      "source": "S&P Sample (17:12)"
+      "source": "S&P Sample (19:10)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "81.49",
+      "value": "81.34",
       "unit": "$",
       "trend": "rising",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.21",
+      "value": "106.2",
       "unit": "",
       "trend": "falling",
       "status": "live",
@@ -88,9 +88,9 @@
     },
     "y10": {
       "label": "10-Year Treasury",
-      "value": "4.99",
+      "value": "4.22",
       "unit": "%",
-      "trend": "rising",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-21",
       "source": "FRED"
@@ -115,9 +115,9 @@
     },
     "unemployment": {
       "label": "Unemployment",
-      "value": "4.0",
+      "value": "4.1",
       "unit": "%",
-      "trend": "falling",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-21",
       "source": "BLS"
