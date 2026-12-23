@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:55:06.763378+00:00",
+  "generated_at": "2026-12-23T22:01:04.854077+00:00",
   "heat_score": {
     "score": 27,
     "regime": "Low Heat"
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "81.23",
+      "value": "81.24",
       "unit": "$",
       "trend": "falling",
       "status": "live",
