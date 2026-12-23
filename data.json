@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:01:08.030870+00:00",
+  "generated_at": "2026-12-23T21:55:06.763378+00:00",
   "heat_score": {
     "score": 27,
     "regime": "Low Heat"
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 44.8% above 50MA with an A/D ratio of 3.67x.",
+    "narrative": "Market participation stands at 44.8% above 50MA with an A/D ratio of 3.14x.",
     "portfolio_guidance": {
       "stance": "BULLISH / ACCUMULATE",
       "equities": "Overweight Broad Equities & Growth",
@@ -24,22 +24,22 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "15.84",
+      "value": "15.68",
       "unit": "",
       "trend": "falling",
-      "change_pct": -6.82,
+      "change_pct": -7.76,
       "status": "live",
       "date": "2026-12-23",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "3.67",
+      "value": "3.14",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-23",
-      "source": "S&P Sample (22:6)"
+      "source": "S&P Sample (22:7)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "81.37",
+      "value": "81.23",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.33",
+      "value": "106.34",
       "unit": "",
       "trend": "rising",
       "status": "live",
@@ -79,9 +79,9 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.86",
+      "value": "4.85",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-23",
       "source": "FRED"
@@ -90,7 +90,7 @@
       "label": "10-Year Treasury",
       "value": "5.02",
       "unit": "%",
-      "trend": "rising",
+      "trend": "flat",
       "status": "live",
       "date": "2026-12-23",
       "source": "FRED"
