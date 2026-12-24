@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:01:13.299287+00:00",
+  "generated_at": "2026-12-24T23:01:02.924755+00:00",
   "heat_score": {
     "score": 22,
     "regime": "Low Heat"
@@ -97,9 +97,9 @@
     },
     "spread_10y2y": {
       "label": "10Y-2Y Spread",
-      "value": "0.17",
+      "value": "0.19",
       "unit": "%",
-      "trend": "flat",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-24",
       "source": "FRED"
