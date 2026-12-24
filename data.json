@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T16:01:06.257082+00:00",
+  "generated_at": "2026-12-24T17:01:22.930228+00:00",
   "heat_score": {
-    "score": 25,
+    "score": 22,
     "regime": "Low Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 13.5x.",
+    "narrative": "Market participation stands at 53.6% above 50MA with an A/D ratio of 27.0x.",
     "portfolio_guidance": {
       "stance": "BULLISH / ACCUMULATE",
       "equities": "Overweight Broad Equities & Growth",
@@ -24,35 +24,35 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "15.07",
+      "value": "15.02",
       "unit": "",
       "trend": "falling",
-      "change_pct": -3.89,
+      "change_pct": -4.21,
       "status": "live",
       "date": "2026-12-24",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "13.5",
+      "value": "27.0",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-24",
-      "source": "S&P Sample (27:2)"
+      "source": "S&P Sample (27:1)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "48.3",
+      "value": "53.6",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-24",
       "source": "S&P 500"
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "82.8",
+      "value": "82.1",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "80.8",
+      "value": "80.83",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.07",
+      "value": "106.09",
       "unit": "",
       "trend": "falling",
       "status": "live",
