@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T00:01:10.185905+00:00",
+  "generated_at": "2026-12-24T01:01:05.696010+00:00",
   "heat_score": {
-    "score": 27,
+    "score": 31,
     "regime": "Low Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 44.8% above 50MA with an A/D ratio of 3.14x.",
+    "narrative": "Market participation stands at 42.9% above 50MA with an A/D ratio of 2.11x.",
     "portfolio_guidance": {
       "stance": "BULLISH / ACCUMULATE",
       "equities": "Overweight Broad Equities & Growth",
@@ -27,23 +27,23 @@
       "value": "15.68",
       "unit": "",
       "trend": "falling",
-      "change_pct": -7.76,
+      "change_pct": -9.63,
       "status": "live",
       "date": "2026-12-24",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "3.14",
+      "value": "2.11",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-24",
-      "source": "S&P Sample (22:7)"
+      "source": "S&P Sample (19:9)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "44.8",
+      "value": "42.9",
       "unit": "%",
       "trend": "falling",
       "status": "live",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "82.8",
+      "value": "78.6",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "81.2",
+      "value": "81.17",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.35",
+      "value": "106.33",
       "unit": "",
       "trend": "rising",
       "status": "live",
