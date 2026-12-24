@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T14:01:00.223792+00:00",
+  "generated_at": "2026-12-24T15:01:12.219596+00:00",
   "heat_score": {
-    "score": 25,
-    "regime": "Low Heat"
+    "score": 37,
+    "regime": "Elevated"
   },
   "data_health": {
     "status": "healthy",
@@ -10,36 +10,36 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 8.67x.",
+    "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 1.0x.",
     "portfolio_guidance": {
-      "stance": "BULLISH / ACCUMULATE",
-      "equities": "Overweight Broad Equities & Growth",
-      "gold": "Hold Core Strategic Allocation",
-      "btc": "Overweight / Risk-On Tilt",
-      "bonds": "Neutral / Short Duration Yield",
+      "stance": "NEUTRAL / TACTICAL",
+      "equities": "Core Allocation (High-Quality Growth)",
+      "gold": "Hold Core Position",
+      "btc": "Tactical Allocation",
+      "bonds": "Neutral Duration",
       "tips": "Underweight",
-      "cash": "Deploy Excess Cash (5% Minimum)"
+      "cash": "Maintain Standard Buffer (5-10%)"
     }
   },
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "15.42",
+      "value": "15.3",
       "unit": "",
       "trend": "falling",
-      "change_pct": -1.66,
+      "change_pct": -2.42,
       "status": "live",
       "date": "2026-12-24",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "8.67",
+      "value": "1.0",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-24",
-      "source": "S&P Sample (26:3)"
+      "source": "S&P Sample (29:0)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "80.51",
+      "value": "80.58",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.15",
+      "value": "106.09",
       "unit": "",
       "trend": "falling",
       "status": "live",
