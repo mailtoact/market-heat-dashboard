@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T00:01:09.164168+00:00",
+  "generated_at": "2026-12-25T01:01:23.839640+00:00",
   "heat_score": {
-    "score": 22,
+    "score": 24,
     "regime": "Low Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 55.2% above 50MA with an A/D ratio of 13.5x.",
+    "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 8.67x.",
     "portfolio_guidance": {
       "stance": "BULLISH / ACCUMULATE",
       "equities": "Overweight Broad Equities & Growth",
@@ -34,18 +34,18 @@
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "13.5",
+      "value": "8.67",
       "unit": "x",
       "trend": "rising",
       "status": "live",
       "date": "2026-12-25",
-      "source": "S&P Sample (27:2)"
+      "source": "S&P Sample (26:3)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "55.2",
+      "value": "48.3",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-25",
       "source": "S&P 500"
