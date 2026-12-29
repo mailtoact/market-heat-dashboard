@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T17:01:28.634875+00:00",
+  "generated_at": "2026-12-29T18:01:04.551208+00:00",
   "heat_score": {
-    "score": 48,
+    "score": 47,
     "regime": "Elevated"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 0.45x.",
+    "narrative": "Market participation stands at 50.0% above 50MA with an A/D ratio of 0.47x.",
     "portfolio_guidance": {
       "stance": "NEUTRAL / TACTICAL",
       "equities": "Core Allocation (High-Quality Growth)",
@@ -24,35 +24,35 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "15.59",
+      "value": "15.81",
       "unit": "",
       "trend": "rising",
-      "change_pct": 1.04,
+      "change_pct": 2.46,
       "status": "live",
       "date": "2026-12-29",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.45",
+      "value": "0.47",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-29",
-      "source": "S&P Sample (9:20)"
+      "source": "S&P Sample (9:19)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "48.3",
+      "value": "50.0",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-29",
       "source": "S&P 500"
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "82.8",
+      "value": "85.7",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -61,7 +61,7 @@
     },
     "wti": {
       "label": "WTI Crude",
-      "value": "79.57",
+      "value": "79.28",
       "unit": "$",
       "trend": "falling",
       "status": "live",
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.68",
+      "value": "106.74",
       "unit": "",
       "trend": "rising",
       "status": "live",
