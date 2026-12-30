@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:01:09.573931+00:00",
+  "generated_at": "2026-12-30T22:01:06.632623+00:00",
   "heat_score": {
     "score": 53,
     "regime": "Elevated"
@@ -24,10 +24,10 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "16.93",
+      "value": "16.82",
       "unit": "",
       "trend": "rising",
-      "change_pct": 8.87,
+      "change_pct": 8.17,
       "status": "live",
       "date": "2026-12-30",
       "source": "CBOE"
@@ -88,9 +88,9 @@
     },
     "y10": {
       "label": "10-Year Treasury",
-      "value": "5.04",
+      "value": "5.07",
       "unit": "%",
-      "trend": "flat",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-30",
       "source": "FRED"
