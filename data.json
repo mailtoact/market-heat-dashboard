@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:01:06.632623+00:00",
+  "generated_at": "2026-12-30T23:01:09.253120+00:00",
   "heat_score": {
     "score": 53,
     "regime": "Elevated"
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.98",
+      "value": "106.96",
       "unit": "",
       "trend": "rising",
       "status": "live",
@@ -97,7 +97,7 @@
     },
     "spread_10y2y": {
       "label": "10Y-2Y Spread",
-      "value": "0.22",
+      "value": "0.23",
       "unit": "%",
       "trend": "rising",
       "status": "live",
