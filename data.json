@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:01:05.516030+00:00",
+  "generated_at": "2026-12-31T14:01:04.013707+00:00",
   "heat_score": {
     "score": 55,
     "regime": "High Heat"
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "107.04",
+      "value": "107.17",
       "unit": "",
       "trend": "rising",
       "status": "live",
