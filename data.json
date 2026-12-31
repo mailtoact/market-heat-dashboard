@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T15:01:19.289720+00:00",
+  "generated_at": "2026-12-31T16:01:11.126143+00:00",
   "heat_score": {
-    "score": 55,
+    "score": 56,
     "regime": "High Heat"
   },
   "data_health": {
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 0.26x.",
+    "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 0.21x.",
     "portfolio_guidance": {
       "stance": "CAUTIOUS / HEDGE RISKS",
       "equities": "Neutral / Selective Quality",
@@ -24,22 +24,22 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "18.18",
+      "value": "18.42",
       "unit": "",
       "trend": "rising",
-      "change_pct": 8.09,
+      "change_pct": 9.51,
       "status": "live",
       "date": "2026-12-31",
       "source": "CBOE"
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.26",
+      "value": "0.21",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-31",
-      "source": "S&P Sample (6:23)"
+      "source": "S&P Sample (5:24)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
@@ -52,7 +52,7 @@
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "79.3",
+      "value": "72.4",
       "unit": "%",
       "trend": "rising",
       "status": "live",
@@ -106,9 +106,9 @@
     },
     "hy_spread": {
       "label": "High Yield Spread",
-      "value": "3.51",
+      "value": "3.56",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-31",
       "source": "FRED"
