@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T08:01:17.702565+00:00",
+  "generated_at": "2026-12-31T09:01:10.336489+00:00",
   "heat_score": {
-    "score": 53,
+    "score": 54,
     "regime": "Elevated"
   },
   "data_health": {
@@ -24,10 +24,10 @@
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "16.82",
+      "value": "17.81",
       "unit": "",
       "trend": "rising",
-      "change_pct": 8.17,
+      "change_pct": 5.89,
       "status": "live",
       "date": "2026-12-31",
       "source": "CBOE"
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "107.15",
+      "value": "107.13",
       "unit": "",
       "trend": "rising",
       "status": "live",
