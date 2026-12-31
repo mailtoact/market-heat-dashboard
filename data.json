@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:01:10.483432+00:00",
+  "generated_at": "2026-12-31T11:01:06.184442+00:00",
   "heat_score": {
     "score": 55,
     "regime": "High Heat"
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 46.4% above 50MA with an A/D ratio of 0.22x.",
+    "narrative": "Market participation stands at 46.4% above 50MA with an A/D ratio of 0.17x.",
     "portfolio_guidance": {
       "stance": "CAUTIOUS / HEDGE RISKS",
       "equities": "Neutral / Selective Quality",
@@ -34,12 +34,12 @@
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.22",
+      "value": "0.17",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2026-12-31",
-      "source": "S&P Sample (5:23)"
+      "source": "S&P Sample (4:24)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
@@ -70,9 +70,9 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "106.95",
+      "value": "107.03",
       "unit": "",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2026-12-31",
       "source": "ICE"
