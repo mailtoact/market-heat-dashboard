@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T21:01:05.532167+00:00",
+  "generated_at": "2026-12-31T22:01:03.852782+00:00",
   "heat_score": {
-    "score": 55,
-    "regime": "High Heat"
+    "score": 54,
+    "regime": "Elevated"
   },
   "data_health": {
     "status": "healthy",
@@ -12,22 +12,22 @@
   "interpretation": {
     "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 0.32x.",
     "portfolio_guidance": {
-      "stance": "CAUTIOUS / HEDGE RISKS",
-      "equities": "Neutral / Selective Quality",
-      "gold": "Accumulate on Dips",
-      "btc": "Tactical / Reduced Sizing",
-      "bonds": "Overweight Intermediate Duration",
-      "tips": "Neutral",
-      "cash": "Raise Cash (10-15% Buffer)"
+      "stance": "NEUTRAL / TACTICAL",
+      "equities": "Core Allocation (High-Quality Growth)",
+      "gold": "Hold Core Position",
+      "btc": "Tactical Allocation",
+      "bonds": "Neutral Duration",
+      "tips": "Underweight",
+      "cash": "Maintain Standard Buffer (5-10%)"
     }
   },
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "17.92",
+      "value": "17.69",
       "unit": "",
       "trend": "rising",
-      "change_pct": 6.54,
+      "change_pct": 5.17,
       "status": "live",
       "date": "2026-12-31",
       "source": "CBOE"
@@ -79,18 +79,18 @@
     },
     "y2": {
       "label": "2-Year Treasury",
-      "value": "4.85",
+      "value": "4.83",
       "unit": "%",
-      "trend": "flat",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-31",
       "source": "FRED"
     },
     "y10": {
       "label": "10-Year Treasury",
-      "value": "5.07",
+      "value": "5.06",
       "unit": "%",
-      "trend": "rising",
+      "trend": "falling",
       "status": "live",
       "date": "2026-12-31",
       "source": "FRED"
