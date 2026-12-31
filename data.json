@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T12:01:04.986068+00:00",
+  "generated_at": "2026-12-31T13:01:05.516030+00:00",
   "heat_score": {
-    "score": 54,
-    "regime": "Elevated"
+    "score": 55,
+    "regime": "High Heat"
   },
   "data_health": {
     "status": "healthy",
@@ -12,22 +12,22 @@
   "interpretation": {
     "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 0.21x.",
     "portfolio_guidance": {
-      "stance": "NEUTRAL / TACTICAL",
-      "equities": "Core Allocation (High-Quality Growth)",
-      "gold": "Hold Core Position",
-      "btc": "Tactical Allocation",
-      "bonds": "Neutral Duration",
-      "tips": "Underweight",
-      "cash": "Maintain Standard Buffer (5-10%)"
+      "stance": "CAUTIOUS / HEDGE RISKS",
+      "equities": "Neutral / Selective Quality",
+      "gold": "Accumulate on Dips",
+      "btc": "Tactical / Reduced Sizing",
+      "bonds": "Overweight Intermediate Duration",
+      "tips": "Neutral",
+      "cash": "Raise Cash (10-15% Buffer)"
     }
   },
   "indicators": {
     "vix": {
       "label": "VIX Index",
-      "value": "17.8",
+      "value": "17.88",
       "unit": "",
       "trend": "rising",
-      "change_pct": 5.83,
+      "change_pct": 6.3,
       "status": "live",
       "date": "2026-12-31",
       "source": "CBOE"
@@ -70,7 +70,7 @@
     },
     "dxy": {
       "label": "US Dollar Index",
-      "value": "107.06",
+      "value": "107.04",
       "unit": "",
       "trend": "rising",
       "status": "live",
