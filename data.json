@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:01:21.886152+00:00",
+  "generated_at": "2027-01-02T07:01:01.061718+00:00",
   "heat_score": {
     "score": 54,
     "regime": "Elevated"
@@ -10,7 +10,7 @@
     "total_count": 12
   },
   "interpretation": {
-    "narrative": "Market participation stands at 48.3% above 50MA with an A/D ratio of 0.32x.",
+    "narrative": "Market participation stands at 50.0% above 50MA with an A/D ratio of 0.27x.",
     "portfolio_guidance": {
       "stance": "NEUTRAL / TACTICAL",
       "equities": "Core Allocation (High-Quality Growth)",
@@ -34,25 +34,25 @@
     },
     "ad_ratio": {
       "label": "A/D Ratio",
-      "value": "0.32",
+      "value": "0.27",
       "unit": "x",
       "trend": "falling",
       "status": "live",
       "date": "2027-01-02",
-      "source": "S&P Sample (7:22)"
+      "source": "S&P Sample (6:22)"
     },
     "breadth_50sma": {
       "label": "% Stocks > 50MA",
-      "value": "48.3",
+      "value": "50.0",
       "unit": "%",
-      "trend": "falling",
+      "trend": "rising",
       "status": "live",
       "date": "2027-01-02",
       "source": "S&P 500"
     },
     "breadth_200sma": {
       "label": "% Stocks > 200MA",
-      "value": "79.3",
+      "value": "78.6",
       "unit": "%",
       "trend": "rising",
       "status": "live",
